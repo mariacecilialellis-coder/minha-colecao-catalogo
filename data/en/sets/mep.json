@@ -1,11 +1,11 @@
 {
   "cardCount": {
     "firstEd": 0,
-    "holo": 148,
+    "holo": 157,
     "normal": 1,
     "official": 0,
     "reverse": 0,
-    "total": 112
+    "total": 119
   },
   "cards": [
     {
@@ -557,6 +557,41 @@
       "id": "mep-110",
       "localId": "110",
       "name": "Umbreon ex"
+    },
+    {
+      "id": "mep-111",
+      "localId": "111",
+      "name": "Masquerain"
+    },
+    {
+      "id": "mep-112",
+      "localId": "112",
+      "name": "Magmortar"
+    },
+    {
+      "id": "mep-113",
+      "localId": "113",
+      "name": "Enamorus"
+    },
+    {
+      "id": "mep-114",
+      "localId": "114",
+      "name": "Kommo-o"
+    },
+    {
+      "id": "mep-115",
+      "localId": "115",
+      "name": "Spritzee"
+    },
+    {
+      "id": "mep-116",
+      "localId": "116",
+      "name": "Seel"
+    },
+    {
+      "id": "mep-117",
+      "localId": "117",
+      "name": "Kyogre"
     },
     {
       "id": "mep-120",

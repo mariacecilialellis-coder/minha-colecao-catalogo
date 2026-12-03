@@ -5,7 +5,7 @@
     "normal": 1,
     "official": 214,
     "reverse": 1,
-    "total": 234
+    "total": 235
   },
   "cards": [
     {
@@ -1176,6 +1176,11 @@
       "id": "sm10-195",
       "image": "https://assets.tcgdex.net/en/sm/sm10/195",
       "localId": "195",
+      "name": "Dedenne GX"
+    },
+    {
+      "id": "sm10-195a",
+      "localId": "195a",
       "name": "Dedenne GX"
     },
     {

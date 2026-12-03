@@ -531,15 +531,15 @@
       "name": "Furfrou"
     },
     {
-      "id": "xy2-88a",
-      "image": "https://assets.tcgdex.net/pt/xy/xy2/88a",
-      "localId": "88a",
-      "name": "Ferreiro"
-    },
-    {
       "id": "xy2-88",
       "image": "https://assets.tcgdex.net/pt/xy/xy2/88",
       "localId": "88",
+      "name": "Ferreiro"
+    },
+    {
+      "id": "xy2-88a",
+      "image": "https://assets.tcgdex.net/pt/xy/xy2/88a",
+      "localId": "88a",
       "name": "Ferreiro"
     },
     {

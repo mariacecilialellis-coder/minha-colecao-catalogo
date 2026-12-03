@@ -447,15 +447,15 @@
       "name": "Shauna"
     },
     {
-      "id": "g1-73",
-      "image": "https://assets.tcgdex.net/en/xy/g1/73",
-      "localId": "73",
-      "name": "Team Flare Grunt"
-    },
-    {
       "id": "g1-73a",
       "image": "https://assets.tcgdex.net/en/xy/g1/73a",
       "localId": "73a",
+      "name": "Team Flare Grunt"
+    },
+    {
+      "id": "g1-73",
+      "image": "https://assets.tcgdex.net/en/xy/g1/73",
+      "localId": "73",
       "name": "Team Flare Grunt"
     },
     {

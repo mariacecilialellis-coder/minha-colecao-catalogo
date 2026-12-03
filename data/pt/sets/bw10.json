@@ -1,10 +1,10 @@
 {
   "cardCount": {
     "firstEd": 0,
-    "holo": 1,
-    "normal": 2,
+    "holo": 33,
+    "normal": 74,
     "official": 101,
-    "reverse": 3,
+    "reverse": 85,
     "total": 105
   },
   "cards": [

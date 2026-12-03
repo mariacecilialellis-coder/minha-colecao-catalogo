@@ -654,18 +654,18 @@
     }
   },
   {
-    "id": "cel25cc",
-    "name": "Celebrações Coleção Clássica",
+    "id": "cel25",
+    "name": "Celebrações",
+    "logo": "https://assets.tcgdex.net/pt/swsh/cel25/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
     "cardCount": {
       "total": 25,
       "official": 25
     }
   },
   {
-    "id": "cel25",
-    "name": "Celebrações",
-    "logo": "https://assets.tcgdex.net/pt/swsh/cel25/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
+    "id": "cel25cc",
+    "name": "Celebrações Coleção Clássica",
     "cardCount": {
       "total": 25,
       "official": 25
@@ -746,6 +746,14 @@
     }
   },
   {
+    "id": "swsh12tg",
+    "name": "Tempestade Prateada Galeria de Treinador",
+    "cardCount": {
+      "total": 30,
+      "official": 30
+    }
+  },
+  {
     "id": "swsh12",
     "name": "Tempestade Prateada",
     "logo": "https://assets.tcgdex.net/pt/swsh/swsh12/logo",
@@ -753,14 +761,6 @@
     "cardCount": {
       "total": 215,
       "official": 195
-    }
-  },
-  {
-    "id": "swsh12tg",
-    "name": "Tempestade Prateada Galeria de Treinador",
-    "cardCount": {
-      "total": 30,
-      "official": 30
     }
   },
   {
@@ -782,6 +782,14 @@
     }
   },
   {
+    "id": "svp",
+    "name": "SVP Black Star Promos",
+    "cardCount": {
+      "total": 225,
+      "official": 225
+    }
+  },
+  {
     "id": "sve",
     "name": "Escarlate e Violeta Energia",
     "cardCount": {
@@ -797,14 +805,6 @@
     "cardCount": {
       "total": 258,
       "official": 198
-    }
-  },
-  {
-    "id": "svp",
-    "name": "SVP Black Star Promos",
-    "cardCount": {
-      "total": 225,
-      "official": 225
     }
   },
   {
@@ -897,20 +897,20 @@
     }
   },
   {
+    "id": "P-A",
+    "name": "Promo-A",
+    "cardCount": {
+      "total": 0,
+      "official": 0
+    }
+  },
+  {
     "id": "A1",
     "name": "Dominação Genética",
     "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
     "cardCount": {
       "total": 226,
       "official": 226
-    }
-  },
-  {
-    "id": "P-A",
-    "name": "Promo-A",
-    "cardCount": {
-      "total": 0,
-      "official": 0
     }
   },
   {
@@ -993,20 +993,20 @@
     }
   },
   {
-    "id": "sv10.5w",
-    "name": "Fogo Branco",
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
-    "cardCount": {
-      "total": 173,
-      "official": 86
-    }
-  },
-  {
     "id": "sv10.5b",
     "name": "Raio Preto",
     "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
     "cardCount": {
       "total": 172,
+      "official": 86
+    }
+  },
+  {
+    "id": "sv10.5w",
+    "name": "Fogo Branco",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
+    "cardCount": {
+      "total": 173,
       "official": 86
     }
   },
@@ -1031,7 +1031,7 @@
     "id": "mep",
     "name": "MEP Black Star Promos",
     "cardCount": {
-      "total": 80,
+      "total": 87,
       "official": 0
     }
   },

@@ -261,15 +261,15 @@
       "name": "Pupitar"
     },
     {
-      "id": "xy10-43a",
-      "image": "https://assets.tcgdex.net/en/xy/xy10/43a",
-      "localId": "43a",
-      "name": "Regirock EX"
-    },
-    {
       "id": "xy10-43",
       "image": "https://assets.tcgdex.net/en/xy/xy10/43",
       "localId": "43",
+      "name": "Regirock EX"
+    },
+    {
+      "id": "xy10-43a",
+      "image": "https://assets.tcgdex.net/en/xy/xy10/43a",
+      "localId": "43a",
       "name": "Regirock EX"
     },
     {
@@ -333,15 +333,15 @@
       "name": "Zygarde"
     },
     {
-      "id": "xy10-54",
-      "image": "https://assets.tcgdex.net/en/xy/xy10/54",
-      "localId": "54",
-      "name": "Zygarde EX"
-    },
-    {
       "id": "xy10-54a",
       "image": "https://assets.tcgdex.net/en/xy/xy10/54a",
       "localId": "54a",
+      "name": "Zygarde EX"
+    },
+    {
+      "id": "xy10-54",
+      "image": "https://assets.tcgdex.net/en/xy/xy10/54",
+      "localId": "54",
       "name": "Zygarde EX"
     },
     {
@@ -687,15 +687,15 @@
       "name": "Scorched Earth"
     },
     {
-      "id": "xy10-111a",
-      "image": "https://assets.tcgdex.net/en/xy/xy10/111a",
-      "localId": "111a",
-      "name": "Shauna"
-    },
-    {
       "id": "xy10-111",
       "image": "https://assets.tcgdex.net/en/xy/xy10/111",
       "localId": "111",
+      "name": "Shauna"
+    },
+    {
+      "id": "xy10-111a",
+      "image": "https://assets.tcgdex.net/en/xy/xy10/111a",
+      "localId": "111a",
       "name": "Shauna"
     },
     {
